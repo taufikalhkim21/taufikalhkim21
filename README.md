@@ -29,7 +29,7 @@
 
 ###
 
-<p align="left">I'm Muhammad Taufik Al Hakim<br><br>- I am a student at Suryakencana University<br>- I'm currently learning HTML and CSS<br>-  I want to be a reliable programmer</p>
+<p align="left">I'm Muhammad Taufik Al Hakim<br><br>- I am a student at Suryakencana University<br>Gweh Jago Semuanya<br>-  I want to be a reliable programmer</p>
 
 ###
 
